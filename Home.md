@@ -72,6 +72,11 @@ Step18- The Emulator has been launched successfully
 
 ![18](https://github.com/sabu4947/Android-Security/assets/54542719/72434b95-6f1e-4de2-9515-b1a6aa5d847a)
 
+Step19- The gradle has been built successfully
+
+![19](https://github.com/sabu4947/Android-Security/assets/54542719/12ed81ed-de59-4334-8d62-d9efef802a64)
+
+
 
 
 
