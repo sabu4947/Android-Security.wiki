@@ -44,6 +44,13 @@ Step11- We can create a new hardware profile instead of existing device and modi
 
 ![11](https://github.com/sabu4947/Android-Security/assets/54542719/89d1c589-074c-4097-ad41-5ea6ae7c413d)
 
+Step12- While choosing the emulator, make sure it has play store otion as we might be needed to download few applications.
+
+![12](https://github.com/sabu4947/Android-Security/assets/54542719/f8883d70-9714-4024-9314-3672e88a9142)
+
+
+
+
 
 
 
