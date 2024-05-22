@@ -52,6 +52,11 @@ Step13- We have to choose the android version and download it accordingly.
 
 ![13](https://github.com/sabu4947/Android-Security/assets/54542719/0d6aaa1d-9f73-46b6-aa69-29ba453b28dd)
 
+Step14- Here, i am installing "R" version of android since it is a stable version having Android 11, so higher the version, better will be the security.
+
+![14](https://github.com/sabu4947/Android-Security/assets/54542719/26d59c9d-4361-4639-87eb-013188ff60f8)
+
+
 
 
 
