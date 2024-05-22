@@ -48,6 +48,11 @@ Step12- While choosing the emulator, make sure it has play store otion as we mig
 
 ![12](https://github.com/sabu4947/Android-Security/assets/54542719/f8883d70-9714-4024-9314-3672e88a9142)
 
+Step13- We have to choose the android version and download it accordingly.
+
+![13](https://github.com/sabu4947/Android-Security/assets/54542719/0d6aaa1d-9f73-46b6-aa69-29ba453b28dd)
+
+
 
 
 
