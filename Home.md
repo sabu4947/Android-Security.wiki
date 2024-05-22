@@ -68,6 +68,11 @@ Step17- Here, we have named the AVD as demo_avd with android version 11
 
 ![17](https://github.com/sabu4947/Android-Security/assets/54542719/16fff561-4045-4411-b4ee-bcd8972e7c97)
 
+Step18- The Emulator has been launched successfully
+
+![18](https://github.com/sabu4947/Android-Security/assets/54542719/72434b95-6f1e-4de2-9515-b1a6aa5d847a)
+
+
 
 
 
