@@ -40,6 +40,11 @@ Step10- After clicking create device, We can create by choosing "create virtual 
 
 ![10](https://github.com/sabu4947/Android-Security/assets/54542719/f9f612be-823c-478a-9210-21d8df88550a)
 
+Step11- We can create a new hardware profile instead of existing device and modify the screen size also.
+
+![11](https://github.com/sabu4947/Android-Security/assets/54542719/89d1c589-074c-4097-ad41-5ea6ae7c413d)
+
+
 
 
 
