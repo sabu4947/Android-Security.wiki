@@ -20,5 +20,10 @@ Step5-Once the installation is complete, The Android Studio homepage will be dis
 
 ![5](https://github.com/sabu4947/Android-Security/assets/54542719/b6e39680-a128-4971-9793-41270b6b9b2c)
 
+Step6- Choose Empty activity as mentioned in the lecture.
+
+![6](https://github.com/sabu4947/Android-Security/assets/54542719/533bd421-13e6-4aa8-b6c1-cdf6c463b99e)
+
+
 
 
