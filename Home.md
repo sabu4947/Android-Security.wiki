@@ -32,6 +32,11 @@ Step8- The gradle files which are required to execute this project is being down
 
 ![8](https://github.com/sabu4947/Android-Security/assets/54542719/bc328481-f1bc-4ef6-9914-65218c45dce3)
 
+Step9- We can open Device manager by selecting it's icon and check the emulators present. By clicking Add device, we can create a new android emulator.
+
+![9](https://github.com/sabu4947/Android-Security/assets/54542719/9ac5d1ad-d638-483a-8f1f-b0511fb3872d)
+
+
 
 
 
