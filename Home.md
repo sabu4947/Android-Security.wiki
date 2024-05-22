@@ -56,6 +56,11 @@ Step14- Here, i am installing "R" version of android since it is a stable versio
 
 ![14](https://github.com/sabu4947/Android-Security/assets/54542719/26d59c9d-4361-4639-87eb-013188ff60f8)
 
+Step15- The installation has completed, click finish
+
+![15](https://github.com/sabu4947/Android-Security/assets/54542719/42bebdca-527c-47ec-88c3-ddc371bbd45d)
+
+
 
 
 
