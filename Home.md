@@ -8,3 +8,8 @@ Step2- Android Studio is being installed, since i am using windows as host OS, d
 
 ![2](https://github.com/sabu4947/Android-Security/assets/54542719/128b736d-499a-49ea-982c-2446d0f52d7a)
 
+Step3- Run the application
+
+![3](https://github.com/sabu4947/Android-Security/assets/54542719/23c42121-9aa5-4998-aa27-2e51d51f4fce)
+
+
