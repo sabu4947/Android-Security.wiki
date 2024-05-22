@@ -36,6 +36,10 @@ Step9- We can open Device manager by selecting it's icon and check the emulators
 
 ![9](https://github.com/sabu4947/Android-Security/assets/54542719/9ac5d1ad-d638-483a-8f1f-b0511fb3872d)
 
+Step10- After clicking create device, We can create by choosing "create virtual device" instead of choosing connect remote device.
+
+![10](https://github.com/sabu4947/Android-Security/assets/54542719/f9f612be-823c-478a-9210-21d8df88550a)
+
 
 
 
