@@ -16,4 +16,9 @@ Step4- The installation process has started.
 
 ![4](https://github.com/sabu4947/Android-Security/assets/54542719/d8f5a009-5e9a-484b-9055-67384386504f)
 
+Step5-Once the installation is complete, The Android Studio homepage will be displayed.
+
+![5](https://github.com/sabu4947/Android-Security/assets/54542719/b6e39680-a128-4971-9793-41270b6b9b2c)
+
+
 
