@@ -24,6 +24,11 @@ Step6- Choose Empty activity as mentioned in the lecture.
 
 ![6](https://github.com/sabu4947/Android-Security/assets/54542719/533bd421-13e6-4aa8-b6c1-cdf6c463b99e)
 
+Step 7-After renaming my filename as MyApp01 and we chose android version as nougat 7.0 and it is advised not to switch to lower versions as there will be compatibility issues.
+
+![7](https://github.com/sabu4947/Android-Security/assets/54542719/03fe09b1-82fa-4cb7-baae-909c95172a2a)
+
+
 
 
 
