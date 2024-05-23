@@ -76,6 +76,11 @@ Step19- The gradle has been built successfully
 
 ![19](https://github.com/sabu4947/Android-Security/assets/54542719/12ed81ed-de59-4334-8d62-d9efef802a64)
 
+Step20- Exploring created application-We click on the run application button, to launch the created application in the Avd.
+
+![20](https://github.com/sabu4947/Android-Security/assets/54542719/100b1f92-ddc4-4a08-a364-8c3a98f1d721)
+
+
 
 
 
