@@ -1,3 +1,7 @@
+**SABARISH V.S**
+**CB.SC.P2CYS23001**
+
+
 **Android Studio Installation**
 
 Step1- Open google chrome and find the link to install Android Studio
@@ -79,6 +83,11 @@ Step19- The gradle has been built successfully
 Step20- Exploring created application-We click on the run application button, to launch the created application in the Avd.
 
 ![20](https://github.com/sabu4947/Android-Security/assets/54542719/100b1f92-ddc4-4a08-a364-8c3a98f1d721)
+
+Step21- On clicking on the Email icon, we note that a Snackbar message is shown in the application.
+
+![21](https://github.com/sabu4947/Android-Security/assets/54542719/03e29e12-28ad-4f32-b353-fe04a25aecae)
+
 
 
 
