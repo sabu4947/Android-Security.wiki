@@ -763,6 +763,9 @@ CRYLOGGER runs your app by using Monkey or the user-interface events you send to
 
 adb shell monkey -p your.package.name -v 500
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/85c57f8e-652a-40f4-84c3-9a846815d808)
+
+
 
 
 
