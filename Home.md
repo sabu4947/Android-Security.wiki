@@ -695,6 +695,26 @@ On your Android device, open the browser.
 
 Browse to any site using HTTPS. If you've completed the configuration successfully, the page should load without any security warnings, and you should see your traffic in Burp on the Proxy > HTTP history tab.
 
+**Lecture 14 Androwarn**
+
+Androwarn is a tool designed to help in the analysis of Android applications by generating analysis reports. It detects potential security issues and vulnerabilities in Android APK files. Here are the steps to use Androwarn for Android malware analysis:
+
+Step 1: Install Dependencies Androwarn requires certain dependencies to be installed. Ensure you have Python installed, and then install the necessary Python packages.
+
+Install Python version 3.7.1
+
+Activate Python Virtual Environemnt
+
+. ./venv/bin/activate
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/625f76eb-f0fd-4374-b978-63ade515f090)
+
+Step 2: Download Androwarn Download the Androwarn tool from its official GitHub repository.
+
+ git clone https://github.com/maaaaz/androwarn.git
+
+
+
 
 
 
