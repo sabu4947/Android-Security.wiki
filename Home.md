@@ -580,6 +580,10 @@ Application Permissions
 
 Binary Analysis: Decompiles and disassembles the application binary to identify potential security issues in the compiled code.
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/7b4a8bc2-e051-402a-80aa-7d4f4ad729d3)
+
+
+
 
 
 
