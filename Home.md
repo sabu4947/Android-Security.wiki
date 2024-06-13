@@ -439,6 +439,59 @@ and confirm that when we run the following command with the device on the screen
 
 **Access Control Issues – Part 3**
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/258687eb-27c5-47db-86c2-882b6f700f7b)
+
+Let’s Create a PIN and Access the Private Notes via the Generated PIN.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/e8ca0c98-c9ba-4e55-9511-e382cea46e07)
+
+Our Goal is to access the Private Notes without interacting with the application.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/e9599a9e-0510-43be-8e77-076abc377e1d)
+
+2 Files has been logged while creating PIN and Viewing the Private Notes. Analyze the Source code in the JADX.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/69839636-c5ff-4499-a04f-10db3e1fcbdd)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/a63810b7-b5c1-4520-8c6c-7672c7f60849)
+
+**AccessControl3Activity**
+In our AccessControl3Activity, we store our PIN using a SharedPreferences object. This PIN is used for authentication.
+
+When the correct PIN is entered, it launches the AccessControl3NotesActivity activity. This activity validates the entered PIN before showing the notes via a query to NotesProvider.CONTENT_URI.
+
+The NotesProvider is a content provider that dumps all of the notes.
+
+To dump the content provided by NotesProvider, you can use the following command in your terminal:
+
+# adb shell content query --uri content://jakhar.aseem.diva.provider.notesprovider/notes/
+
+**Android Keystore and Key Signing**
+
+The Android Keystore and key signing are essential components in ensuring the security and integrity of Android applications. The Android Keystore System allows developers to securely store cryptographic keys in a way that makes them less susceptible to extraction and misuse.
+
+**Common Operations**
+
+# Generating Keys
+
+You can generate asymmetric (RSA, EC) and symmetric (AES) keys.
+
+## Using Keys
+
+Keys can be used for various operations like encryption, decryption, signing, and verification.
+
+### Storing and Retrieving Keys
+
+Once generated, keys can be stored and later retrieved for cryptographic operations.
+
+Key Generation:
+
+
+
+
+
+
+
 
 
 
