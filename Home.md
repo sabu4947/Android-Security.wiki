@@ -437,6 +437,9 @@ adb shell am start –n jakhar.aseem.diva/.APICredsActivity
 
 and confirm that when we run the following command with the device on the screen with the button.And it automatically shows the screen with the credentials without restrictions, like we had pressed the button.
 
+**Access Control Issues – Part 3**
+
+
 
 
 
