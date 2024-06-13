@@ -340,6 +340,25 @@ We type cat shared_prefs/jakhar.aseem.diva_preferences.xml to see the username a
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/01db284a-4dbd-43aa-a311-35ab55647a08)
 
+We observe the decompiled source code and open the InsecureDataStorage1Activity in the JADX.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/26174662-1a7a-499f-b013-b63a6eb9e9c2)
+
+**4. Insecure Data Storage- Part 2**
+
+We explore the application by entering username and password in the EditText field.
+
+We use adb shell to explore the file system used by the application.
+
+Inside the /data/data/jakhar.aseem.diva directory, we notice the databases and shared_prefs directory.
+
+We observe that there is a new file inside the databases directory
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/8c45892b-9ecd-447d-b27a-8949c6256a4a)
+
+
+
+
 
 
 
