@@ -114,6 +114,36 @@ pm list packages has various options to configure the output.-3 option is used t
 
 pm list packages -3
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/db6eeaa4-fefd-4bbf-95e7-e2700c577e08)
+
+To check the Process ID (PID) of the currently running applications, we use the ps-A command.
+
+ps -A | grep youtube
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/8fb88870-87b3-4c80-90f2-21b369963bcd)
+
+pm path is used to get the path of the installed APK file.
+
+pm  path com.google.android.youtube
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/0eb162fa-2ae4-4ffe-8ac9-78efa9fee2aa)
+
+adb pull /product/app/YouTube/YouTube.apk
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/50713b5a-4af8-4c6d-b0a1-fe9b4a1fe4f5)
+
+dir
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/95b2a259-cace-46ce-825d-c7d2b5dadf79)
+
+echo "This is some file" > somefile.txt
+
+adb push somefile.txt /sdcard/
+
+
+
+
+
 
 
 
