@@ -582,6 +582,16 @@ Binary Analysis: Decompiles and disassembles the application binary to identify 
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/7b4a8bc2-e051-402a-80aa-7d4f4ad729d3)
 
+Manifest Analysis (Android): Analyzes the Android manifest file for permissions, activities, services, and other components to identify potential security misconfigurations.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/6dd5a5dc-692e-4505-8f81-30ca080f7147)
+
+Overall Analysis:
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/77673ffb-264e-4f21-8048-9cc6a961cc7b)
+
+
+
 
 
 
