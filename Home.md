@@ -102,6 +102,19 @@ Basic commands-
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/6a027524-dd1c-4298-bdb2-c962caef92ab)
 
+pm list packages
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/d5562612-0dc3-43d4-afaa-39a76333a646)
+
+pm list packages | grep youtube
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/ec307b56-c5f8-4944-ae69-52b2e7843e02)
+
+pm list packages has various options to configure the output.-3 option is used to filter and display only show third party packages.-s option is used to filter and display only system packages
+
+pm list packages -3
+
+
 
 
 
