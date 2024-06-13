@@ -423,6 +423,21 @@ by pressing view API CREDENTIALS
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/3a878abd-3ce5-4460-b82c-0357bc8c9929)
 
+Our aim is without any userinteraction we need acces that API CREDENTIALS
+
+When we open the adb logcat and click on the button, we can find the activity name. Command
+
+logcat | grep -i “APICredActivity”
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/4ebaf55f-9ba4-4aff-98df-38fd5be3b506)
+
+we run the following command:
+
+adb shell am start –n jakhar.aseem.diva/.APICredsActivity
+
+and confirm that when we run the following command with the device on the screen with the button.And it automatically shows the screen with the credentials without restrictions, like we had pressed the button.
+
+
 
 
 
