@@ -208,6 +208,145 @@ Accessing the camera: android.permission.CAMERA
 
 Characteristics: Require explicit user consent at runtime. If an app needs a dangerous permission, it must include a corresponding <uses-permission> element in the app's manifest file and request the permission at runtime.
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/edd18384-783c-4c5e-9c17-223aaf46c035)
+
+**Broadcast Receiver**
+Broadcast in Android is the system-wide events that can occur when the device starts, when a message is received on the device, when incoming calls are received, or when a device goes to airplane mode, etc.
+
+Broadcast Receivers are used to respond to these system-wide events. Broadcast Receivers allow us to register for the system and application events, and when that event happens, the registered receivers get notified.
+
+There are mainly two types of Broadcast Receivers:
+
+Static Broadcast Receivers: These types of receivers are declared in the manifest file and work even if the app is closed.
+
+Dynamic Broadcast Receivers: These types of receivers work only if the app is active or minimized.
+
+**Intents in Android**
+
+Intents are messaging objects used to request an action from another app component. They are a fundamental aspect of Android development, allowing for communication between different components of an application or between different applications.
+
+**Implicit Intent**
+
+Definition: An implicit intent does not specify the component to receive the intent. Instead, it declares a general action to perform, which allows a component from another app to handle it.
+
+Usage: The Android OS determines which component(s) can handle the intent based on the action specified and any data associated with it.
+Example: If you want to open a webpage, you create an intent with the action Intent.ACTION_VIEW and the URL. The OS will then decide which activity (e.g., a web browser) can handle this intent.
+
+Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse("http://www.example.com"));
+startActivity(intent);
+
+**Explicit Intent**
+
+Definition: An explicit intent specifies the exact component (activity, service, or broadcast receiver) to handle the intent. This is done by providing the component's class name.
+
+Usage: It is used within the same application when you know the exact activity or service that should respond to the intent.
+
+Example: Starting an activity within the same app by explicitly mentioning its class.
+
+Intent intent = new Intent(this, TargetActivity.class);
+startActivity(intent);
+
+**Intent Filters**
+
+Definition: An intent filter is an expression in an app's manifest file that specifies the types of intents the component can respond to.
+
+Usage: By declaring intent filters, an application can specify the intents it can handle. This is used for components like BroadcastReceivers and activities that are intended to be launchable by certain types of intents.
+
+Example: An activity declared as a launcher activity (the main entry point of the application).
+
+<activity android:name=".MainActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity>
+
+**Shared Preferences**
+
+Definition: Shared Preferences is a mechanism for storing and retrieving small amounts of primitive data in the form of key-value pairs.
+
+Storage: The data is stored in an XML file in the application's private directory.
+
+Use Cases: It is typically used to store simple data such as user preferences, settings, and configuration values.
+
+Security: Shared Preferences is not suitable for storing sensitive information because it can be easily accessed by rooted devices or by users with physical access to the device.
+
+**Reverse Engineering of Android App**
+
+# APK Tool
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/b39f4222-cddc-47fb-bf10-566d10b34e19)
+
+Decomiplation: Trying to reach to Source Code From Executable File. Here .dex means Dalvik Executable Code Format
+
+apktool d .\app-debug.apk -o test
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/a2b5087f-1709-4e97-b399-534829e995c4)
+
+We observe that the testsample directory does not contain the classes.dex and resources.arsc files previously present in the ZIP file. We observe that there is a apktool.yml file created in the directory. We also observe that there is another AndroidManifest.xml in a new directory called original. We also observe that there is a new directory called smali which was decompiled from the classes.dex file present in the original APK ZIP archive.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/730b5632-a709-462b-845b-36409f5b4061)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/3c762347-4e6c-4a70-a885-f45a060abff1)
+
+
+**Jadx tool**
+
+jadx is a Dex to Java decompiler. It is a command line and GUI tools for producing Java source code from Android Dex and Apk files
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/f29b3812-f896-4249-810d-502243988f3b)
+
+decompiled JAVA source code is in the JADX window.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/cb6aa3e6-deaf-460d-93ff-8f96eb63ba30)
+
+**We install the APK to the emulator by typing the below command**
+
+adb install diva-beta.apk
+
+**1. Insecure Logging**
+
+We type adb logcat in the terminal window.
+
+adb logcat | grep-i "credit card"
+We click on the Insecure Logging button. We type a number in the EditText field and click on the Check Out button. We observe that An error occurred toast message is shown, and that the logcat has logged the input that was entered.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/b5327504-ee39-49a9-9c3f-2b1841fe4182)
+
+We open JADX and open the diva-beta.apk file. We observe the decompiled source code and open the LogActivity in the JADX
+
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/2a251065-1eca-4358-8a0a-230be360c294)
+
+**2. Hardcoding Issues- Part 1**
+
+We observe the decompiled source code and open the HardcodeActivity in the JADX.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/6932c9a8-8241-4345-aa5f-1e46defb17cb)
+
+We type the hardcoded vendor key in the EditText field.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/d9bf7c99-c9b2-4358-afa7-7269e1029b99)
+
+**3. Insecure Data Storage- Part 1**
+
+We explore the application by entering username and password in the EditText field
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/c39d1099-563d-4286-8512-d773895f6355)
+
+Inside the /data/data/jakhar.aseem.diva directory, we notice the databases and shared_prefs directory.
+
+We type cat shared_prefs/jakhar.aseem.diva_preferences.xml to see the username and password thatwere saved by the application.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/01db284a-4dbd-43aa-a311-35ab55647a08)
+
+
+
+
+
+
+
+
 
 
 
