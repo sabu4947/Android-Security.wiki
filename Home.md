@@ -741,6 +741,10 @@ Androwarn will generate a detailed report based on the analysis of the APK file.
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/7102a30f-67e9-4803-bab5-edcf0637624b)
 
+Step 6: Interpret the Results
+
+Examine the report to understand the potential threats and vulnerabilities present in the APK file. The report will categorize findings and provide insights into what the APK might be doing.
+
 
 
 
