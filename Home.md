@@ -391,6 +391,28 @@ We observe the decompiled source code in the JADX.
 
 We understand that for this Task an activity called SQLInjectionActivity is used.
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/e24c8f14-006d-42f7-ab1a-380732dea964)
+
+We enter 1' OR 1=1-- so that the above SQL query becomes
+
+SELECT * FROM sqliuser WHERE user ='1' OR 1=1--' 
+
+The WHERE clause condition gets evaluated to FALSE or TRUE which is equivalent to TRUE, hence all the records in the database are displayed in the Toast message.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/15b9bad1-e6b9-437e-9e9b-8ea06669e056)
+
+We enter a sensitive path like file:///data/data/jakhar.aseem.diva/shared_prefs/jakhar.aseem.diva_preferences.xml
+
+which only the application has access to and normal user of the device does not have access to. We observe that the file contents are displayed in the WebView.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/c1d17fe5-87dc-4ca1-bff1-2e8953dfdf9a)
+
+We observe the decompiled source code and open the InputValidation2URISchemeActivity in the JADX.
+
+We observe that the user input value in the EditText field is used directly to load in the WebView without any sanitization or validation.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/13ca2310-9d70-40f6-9770-bb5446e57c09)
+
 
 
 
