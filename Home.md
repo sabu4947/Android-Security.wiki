@@ -769,14 +769,18 @@ It will make logs and specifies the analysis made upon cryptographic functionali
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/71069808-7f46-492e-8cb7-4d4374b718e0)
 
-Fuzzing
+**Fuzzing**
+
 “fuzzing” technique to test the security and vulnerabilities of crypto libraries in Android applications.
 
 The tools used for fuzzing in this lecture include
 
 OSS-Fuzz: Continuous Fuzzing Service for Open Source Software
+
 ClusterFuzz: Scalable Fuzzing Infrastructure
+
 FuzzBench: Fuzzer benchmarking as a service
+
 which are automated processes used by Google for open-source projects.
 
 Fuzzing involves testing the behavior and vulnerabilities of functions by manipulating inputs, such as strings or images.
@@ -785,7 +789,8 @@ Fuzzing involves testing the behavior and vulnerabilities of functions by manipu
 
 These are all common fuzzing tools, but we will be discussing the CDF (crypto differential fuzzing) tool.
 
-CDF (crypto differential fuzzing)
+**CDF (crypto differential fuzzing)**
+
 CDF is a tool to automatically test the correctness and security of cryptographic software. CDF can detect implementation errors, compliance failures, side-channel leaks, and so on.
 
 CDF implements a combination of unit tests with "differential fuzzing", an approach that compares the behavior of different implementations of the same primitives when fed edge cases and values maximizing the code coverage.
@@ -793,14 +798,62 @@ CDF implements a combination of unit tests with "differential fuzzing", an appro
 Unlike general-purpose fuzzers and testing software, CDF is:
 
 Smart: CDF knows what kind of algorithm it's testing and adapts to the tested functions.
+
 Fast: CDF tests only what needs to be tested and parallelizes its tests as much as possible.
+
 Polyvalent: CDF isn't specific to any language or API, but supports arbitrary executable programs or scripts.
+
 Portable: CDF will run on any Unix or Windows platform, since it is written in Go without any platform-specific dependencies.
+
 The purpose of CDF is to provide more efficient testing tool to developers and security researchers, being more effective than test vectors and cheaper than manual audit of formal verification.
 
-[CDF](https://github.com/kudelskisecurity/cdf)Refer this for more information.
 
 INSTALLATION
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/811ac8d0-9e96-4107-b984-6edb222ccb80)
+
+git clone https://github.com/kudelskisecurity/cdf.git
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/7499e460-4466-4ceb-9bc3-e9620efd6e61)
+
+**First build the cdf binary.**
+
+make
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/189d953f-ff5e-482b-904e-23bbb89877c4)
+
+make examples-all
+
+will build all the examples.
+
+while
+
+make examples-go
+will only build the Go examples.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/8e3711d3-4839-44f3-a4b3-5663e960d099)
+
+make test
+will run unit tests (of CDF).
+
+you may want to view usage info by running
+
+cdf -h
+
+You may then try an example such as the rsaenc interface against the RSA OAEP Go and CryptoPP examples. Viewing CryptoPP as our reference, you can test the Go implementation by doing:
+
+cdf rsaenc /examples/oaep_rsa2048_go /examples/oaep_rsa2048_cryptopp
+
+This command will perform various tests specific to the rsaenc interface.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/0037d801-1159-4e0d-ac98-876ccfb045ce)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/92864374-3bcd-4928-86dc-77836eaf590f)
+
+
+
+
+
 
 
 
