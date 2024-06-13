@@ -360,6 +360,29 @@ We open the ids2 database using the sqlite3 program, and enter select * from myu
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/da3a4ba0-8509-4416-a728-c93073986981)
 
+We observe the decompiled source code and open the InsecureDataStorage2Activity in the JADX
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/1a23e21b-5f63-499e-b087-70952aca31cd)
+
+**5. Insecure Data Storage- Part 3**
+
+We explore the application by entering username and password in the EditText field.
+
+We use adb shell to explore the file system used by the application.
+
+Inside the /data/data/jakhar.aseem.diva directory, we observe that there is a new file with the name uinfo-1455578291tmp. We display the contents of the file using the cat uinfo-1455578291tmp command.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/4775c66a-79b0-451d-8403-de0c9d897313)
+
+
+We observe the decompiled source code and open the InsecureDataStorage3Activity in the JADX
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/5172472a-240b-4eff-91cb-9e1adcf2e48f)
+
+
+
+
+
 
 
 
