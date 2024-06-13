@@ -765,6 +765,12 @@ adb shell monkey -p your.package.name -v 500
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/85c57f8e-652a-40f4-84c3-9a846815d808)
 
+It will make logs and specifies the analysis made upon cryptographic functionalities of the application.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/71069808-7f46-492e-8cb7-4d4374b718e0)
+
+
+
 
 
 
