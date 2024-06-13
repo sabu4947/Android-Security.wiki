@@ -509,6 +509,20 @@ Signs the APK file using the private key from the keystore.
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/cca1d38c-a125-405c-a0df-bc2d4c7f4537)
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/8a70db49-a3c9-4da4-bfdc-adb7a58b661b)
+
+**APK Signature Scheme v2 and v3**
+
+Enhances security by providing stronger guarantees that the APK hasn't been tampered with.
+The newer Android versions (7.0 and above) use APK Signature Scheme v2 or v3, which offers additional protections compared to the original JAR signing.
+
+**Verifying a Signed JAR/APK File**
+
+To verify that a JAR or APK file has been correctly signed and has not been tampered with, use:
+
+jarsigner -verify -verbose -certs my-application.apk
+
+
 
 
 
