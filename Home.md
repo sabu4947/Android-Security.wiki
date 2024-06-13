@@ -617,6 +617,15 @@ Frida is powerful for:
 
 **Interprocess Communication**: Enabling communication between scripts and target processes.
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/a652d8a1-73d9-49f1-ab1c-365e5ac76dc8)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/0179b322-8a8d-4129-8051-fa80d1ccd47f)
+
+**With Burp Suite:**
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/7a393061-6868-49f5-b651-f31d1a612e59)
+
+
 
 
 
