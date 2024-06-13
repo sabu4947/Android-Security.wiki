@@ -379,6 +379,23 @@ We observe the decompiled source code and open the InsecureDataStorage3Activity 
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/5172472a-240b-4eff-91cb-9e1adcf2e48f)
 
+**7. Input Validation Issues- Part 1**
+
+We explore the application by entering values in the search EditText field
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/b02f1c93-7755-43af-a597-ba83cff96c38)
+
+We observe the decompiled source code in the JADX.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/046645bb-37ef-4228-9de1-caa2bc2cbec1)
+
+We understand that for this Task an activity called SQLInjectionActivity is used.
+
+
+
+
+
+
 
 
 
