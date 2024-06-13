@@ -140,6 +140,13 @@ echo "This is some file" > somefile.txt
 
 adb push somefile.txt /sdcard/
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/e6f4b777-b41c-4bd0-a2fb-922b6ba9ec90)
+
+somefile got txt.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/b6555192-1511-4c79-ac3f-13d21151af19)
+
+
 
 
 
