@@ -713,6 +713,23 @@ Step 2: Download Androwarn Download the Androwarn tool from its official GitHub 
 
  git clone https://github.com/maaaaz/androwarn.git
 
+cd androwarn
+
+Install all required packages from requirement.txt
+
+pip install requirement.txt
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/967fcb67-7e28-48d2-a9ee-8438b1155f70)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/06a32bb1-7b22-4743-aaca-9a91531497c2)
+
+Step 3: Manually Install Androguard
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/d9c1a8a7-d9f5-4b9d-af24-013d9f08b5af)
+
+
+
+
 
 
 
