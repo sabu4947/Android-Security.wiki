@@ -486,6 +486,31 @@ Once generated, keys can be stored and later retrieved for cryptographic operati
 
 Key Generation:
 
+keytool -genkey -v -keystore my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/3582f9e7-c67c-4c0c-b65d-572e281e290a)
+
+**Key Signing**
+
+Key signing is a crucial process in Android development that ensures the authenticity and integrity of an APK file. Each APK must be signed with a certificate before it can be installed on a device.
+
+**Key Components**
+
+**Signing Keys**: The private key used to sign the APK, which must be kept secure.
+
+**Certificates**: The public key certificate corresponding to the signing key, embedded in the APK, allows users to verify the source of the application.
+
+**Tools Used**
+
+**Jarsigner**
+
+Used to sign Java ARchive (JAR) files, including APKs.
+Signs the APK file using the private key from the keystore.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/cca1d38c-a125-405c-a0df-bc2d4c7f4537)
+
+
+
 
 
 
