@@ -88,6 +88,22 @@ Step21- On clicking on the Email icon, we note that a Snackbar message is shown 
 
 ![21](https://github.com/sabu4947/Android-Security/assets/54542719/03e29e12-28ad-4f32-b353-fe04a25aecae)
 
+Basic ADB commands
+
+adb devices
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/312c7296-2135-46fa-a0f7-bf40480fbce3)
+
+ adb-s emulator-5554 shell
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/d616bf6a-4c84-4ed1-bc87-029f2bebb2b7)
+
+Basic commands-
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/6a027524-dd1c-4298-bdb2-c962caef92ab)
+
+
+
 
 
 
