@@ -745,6 +745,25 @@ Step 6: Interpret the Results
 
 Examine the report to understand the potential threats and vulnerabilities present in the APK file. The report will categorize findings and provide insights into what the APK might be doing.
 
+**CRYLOGGER**
+
+CRYLOGGER is a tool that checks Android apps for mistakes in how they use cryptography, which is a way to secure data. These mistakes, called crypto misuses, happen when the encryption methods aren't used correctly according to security guidelines.
+
+**Here's how CRYLOGGER works:**
+
+Automatic Detection: CRYLOGGER finds crypto misuses in your Android app automatically.
+
+No Code Analysis Needed: No need for manual code analysis, CRYLOGGER does it for you.
+
+How it Works: It runs your Android app on the official Android Emulator.
+
+Testing Methods: It tests your app either by randomly interacting with it (like a Monkey) or by using the actions you perform on the emulator's interface.
+
+CRYLOGGER runs your app by using Monkey or the user-interface events you send to the emulator.
+
+adb shell monkey -p your.package.name -v 500
+
+
 
 
 
