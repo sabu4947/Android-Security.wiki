@@ -727,6 +727,25 @@ Step 3: Manually Install Androguard
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/d9c1a8a7-d9f5-4b9d-af24-013d9f08b5af)
 
+**Step 4: Run Androwarn**
+
+ python androwarn.py -i diva-beta.apk -r html -v 3
+
+Execute Androwarn to analyze the APK file. diva-beta.apk with the path to your APK file.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/e295e755-2b54-47ca-972d-99e8fe7ac704)
+
+Step 5: Review the Output
+
+Androwarn will generate a detailed report based on the analysis of the APK file. This report will highlight various aspects such as potential security issues, suspicious behaviors, and other vulnerabilities.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/7102a30f-67e9-4803-bab5-edcf0637624b)
+
+
+
+
+
+
 
 
 
