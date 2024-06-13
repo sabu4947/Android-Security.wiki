@@ -552,6 +552,39 @@ bash ./run.sh
 
 To run mobsf tool
 
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/50df0b84-b6b9-480d-a1ce-98991f416545)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/4cdb1bcd-c5d4-4a3b-b098-3315624aa6f5)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/6c6d979f-148b-4ae0-9bcc-f3021fd6b882)
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/7a625540-0727-44c8-8c3a-69878afafc00)
+
+Static Analysis:
+
+Code Analysis: Scans the application's code for security vulnerabilities, including insecure API usage, hardcoded secrets, and configuration issues.
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/32f3ac89-cd0c-47bd-8fe6-1b2df816b5df)
+
+list of Activities
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/f6a10866-9fa1-4288-bc31-1e01df059c96)
+
+Recent Scans
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/4e040c5f-4d8c-4e70-91ba-6a70a053dd74)
+
+Application Permissions
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/78f547f2-e549-4a9c-8cd9-0b8e6842f5b4)
+
+Binary Analysis: Decompiles and disassembles the application binary to identify potential security issues in the compiled code.
+
+
+
+
+
+
 
 
 
