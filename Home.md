@@ -522,6 +522,37 @@ To verify that a JAR or APK file has been correctly signed and has not been tamp
 
 jarsigner -verify -verbose -certs my-application.apk
 
+Lecture 11 MobSF Tool
+
+Installing Mobsf Tool in Kali Linux VM
+
+git clone https://github.com/MobSF/Mobile-Security-Framework-MobSF.git
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/78770d7c-f30e-478a-b7c1-6b8a3178ea53)
+
+Setting Up MobSF Tool
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/8e05ac96-4d7c-42e6-8242-4ee539ac15c1)
+
+`./setup.sh`  
+
+Then run to install all the dependencies
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/59b841c2-6edf-48b7-9145-61e01b5bbd67)
+
+irst get into the virtual enviroment using the command
+
+. ./venv/bin/activate
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/ac42b7d5-baac-4755-a438-292f15aba66f)
+
+The installation is succesful use the command
+
+bash ./run.sh
+
+To run mobsf tool
+
+
 
 
 
