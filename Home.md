@@ -413,6 +413,19 @@ We observe that the user input value in the EditText field is used directly to l
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/13ca2310-9d70-40f6-9770-bb5446e57c09)
 
+**.ACCESS CONTROL ISSUES - PART 1**
+
+We explore the application by entering values in the search EditText field
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/8bcb0dda-ddab-4485-95af-fdbced622fbd)
+
+by pressing view API CREDENTIALS
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/3a878abd-3ce5-4460-b82c-0357bc8c9929)
+
+
+
+
 
 
 
