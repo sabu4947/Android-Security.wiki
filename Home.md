@@ -356,6 +356,12 @@ We observe that there is a new file inside the databases directory
 
 ![image](https://github.com/sabu4947/Android-Security/assets/54542719/8c45892b-9ecd-447d-b27a-8949c6256a4a)
 
+We open the ids2 database using the sqlite3 program, and enter select * from myuser; to view the saved username and password
+
+![image](https://github.com/sabu4947/Android-Security/assets/54542719/da3a4ba0-8509-4416-a728-c93073986981)
+
+
+
 
 
 
